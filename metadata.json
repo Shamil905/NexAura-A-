@@ -1,0 +1,6 @@
+{
+  "name": "NexAI",
+  "description": "NexAI — şəxsi AI köməkçi (ChatGPT kimi söhbət, Səsli danışıq, Şəkil analiz, Kod köməkçisi, Öz yaddaşı)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
